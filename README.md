@@ -1,6 +1,6 @@
 # Aether Rust — Linux Pressure Observatory
 
-Independent Rust 2024 implementation of Aether 2.0. GPLv3. Read-only Linux telemetry; no root required. Dependencies: serde, serde_json and ctrlc.
+Aether 2.0. GPLv3. Read-only Linux telemetry; no root required. Dependencies: serde, serde_json and ctrlc.
 
 ## Build
 
